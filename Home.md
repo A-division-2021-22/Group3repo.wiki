@@ -5,3 +5,5 @@
 |1|Khushi kori|Chalukya nagar lingad gudi road ,vijayapur|photography,badminton|computer science|![ku](https://user-images.githubusercontent.com/105357853/168428465-18fdd0e0-b6a2-41cf-ba4d-6d3f943bec9d.jpeg)|
 |2|Akash Tegur| Kittur | Photography | Electric and Electonics |  ![WhatsApp Image 2022-05-12 at 8 25 11 PM](https://user-images.githubusercontent.com/105357374/168467182-2634ca51-4eea-494b-ad87-6f2f988f03b6.jpeg)|
 
+
+
