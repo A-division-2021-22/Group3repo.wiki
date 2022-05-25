@@ -17,3 +17,11 @@
 |13|Wheather Machine should be fixed or portable?|It should be portable.|yes| | |
 |14|Do you need any spark plugs to be demonstrated?|No, it's not needed|yes| | |
 |15|Do you want the model to be manually operated or electrically?|It should be electrically operated| |yes| |
+
+
+## PROBLEM DEFINATION
+
+As our college is in need of a 2-stroke internal combustion engine (ICE) for demonstration purpose.in first year basic mechanical engineering(BME) class.
+
+design a semi-automatic 2-stroke internal combustion engine(ICE),which is fuel efficient and produces less smoke.
+
