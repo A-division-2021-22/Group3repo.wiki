@@ -1,3 +1,7 @@
+## PROBLEM DEFINATION
+
+As our college is in need of a 2-stroke internal combustion engine (ICE) for demonstration purpose in first year basic mechanical engineering(BME) course.
+
 ## ED1-PD
 
 |S.NO|QUESTIONS    |ANSWERS   |OBJECTIVE|FUNCTION|CONSTRAINT|
@@ -19,9 +23,6 @@
 |15|Do you want the model to be manually operated or electrically?|It should be electrically operated| |yes| |
 
 
-## PROBLEM DEFINATION
-
-As our college is in need of a 2-stroke internal combustion engine (ICE) for demonstration purpose in first year basic mechanical engineering(BME) course.
 
 
 
