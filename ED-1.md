@@ -2,7 +2,7 @@
 
 As our college is in need of a 2-stroke internal combustion engine (ICE) for demonstration purpose in first year basic mechanical engineering(BME) course.
 
-## ED1-PD
+## 1.1 Question & Answers
 
 |S.NO|QUESTIONS    |ANSWERS   |OBJECTIVE|FUNCTION|CONSTRAINT|
 |----|-------------|----------|---------|--------|----------|
