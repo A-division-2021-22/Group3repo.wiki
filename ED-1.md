@@ -21,7 +21,7 @@
 
 ## PROBLEM DEFINATION
 
-As our college is in need of a 2-stroke internal combustion engine (ICE) for demonstration purpose.in first year basic mechanical engineering(BME) class.
+As our college is in need of a 2-stroke internal combustion engine (ICE) for demonstration purpose in first year basic mechanical engineering(BME) class.
 
-design a semi-automatic 2-stroke internal combustion engine(ICE),which is fuel efficient and produces less smoke.
+
 
