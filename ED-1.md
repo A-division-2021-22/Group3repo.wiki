@@ -12,3 +12,6 @@
 |8|How much does the engine model cost?|Around 3500| | |yes|
 |9|What extra features would you like to add to the model?|Should be controlled by smart phones| | | |
 |10|What about the overall size of the engine model?|1ft *1ft * 1ft| | |yes|
+|11|Do u need any automation required?|yes semiautomatic machine.| |yes| |
+|12|Do you need any sensors?|yes , we require for demonstration for completion of 1 combustion cycle.| |yes| |
+|13|Wheather Machine should be fixed or portable?|It should be portable.|yes| | |
