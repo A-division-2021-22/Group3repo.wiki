@@ -1,4 +1,4 @@
-## PROBLEM DEFINATION
+## PROBLEM DEFINITION
 
 As our college is in need of a 2-stroke internal combustion engine (ICE) for demonstration purpose in first year basic mechanical engineering(BME) course.
 
