@@ -15,3 +15,5 @@
 |11|Do u need any automation required?|yes semiautomatic machine.| |yes| |
 |12|Do you need any sensors?|yes , we require for demonstration for completion of 1 combustion cycle.| |yes| |
 |13|Wheather Machine should be fixed or portable?|It should be portable.|yes| | |
+|14|Do you need any spark plugs to be demonstrated?|No, it's not needed|yes| | |
+|15|Do you want the model to be manually operated or electrically?| |yes| |
