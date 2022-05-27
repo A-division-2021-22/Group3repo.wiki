@@ -6,7 +6,7 @@
 |2|Akash Tegur| Gundyanati (kerwad) , basavan galli | Photography | Electric and Electonics |  ![WhatsApp Image 2022-05-12 at 8 25 11 PM](https://user-images.githubusercontent.com/105357374/168467182-2634ca51-4eea-494b-ad87-6f2f988f03b6.jpeg)|
 |3|Divya Balekundri |926 Market Belgavi|Drawing,Stamp collection|Electronics and Communication|![WhatsApp Image 2022-05-16 at 8 49 05 AM](https://user-images.githubusercontent.com/105553578/168514431-7ab88b25-0d19-4497-86f3-ac983970dbd2.jpeg)|
 |4|Atharva Pawar|T.V center, Bleagavi|Photography,Writing|Computer Science|![WhatsApp Image 2022-05-16 at 8 49 31 AM](https://user-images.githubusercontent.com/106142815/170246460-a7241120-44c2-44c1-b752-e9aeb09a8d59.jpeg)
-|
+
 
 
 
