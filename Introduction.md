@@ -1,4 +1,4 @@
-## Team Mentor: Prof. Niranjan L Pattar
+## Team Mentor:  Prof. Niranjan L Pattar
 
 |SR.NO|NAME OF THE MEMBERS|ADDRESS          |HOBBIES|BRANCH|PHOTO|
 |-----|-------------------|-----------------|-------|------|-----|
