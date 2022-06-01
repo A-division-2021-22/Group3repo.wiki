@@ -10,7 +10,7 @@ As our college is in need of a 2-stroke internal combustion engine (ICE) for dem
 |2|Are you specific regarding type of windturbine?|Yes we are looking for a Savonius wind turbine|yes| | |
 |3|Are you okay with the low efficiency of savonius wind turbine?|Yes, we are okay with the low efficiency of Savonius wind turbine| | yes| |
 |4|Savonius wind turbine develop high staring torque, do you need that? |Yes it is okay.|yes |  | |
-|5|what kind of indiators do you need in the model|?We need the indication of convertion of power. | yes| | |
+|5|What kind of indiators do you need in the model|?We need the indication of convertion of power. | yes| | |
 |6|Does the weight of the engine model matter?|As we prefer a light weight ,around 1kg| | |yes|
 |7|How should be the arrangement of engine cylinder|Inline arrangement|yes| | |
 |8|How much does the engine model cost?|Around 3500/-| | |yes|
